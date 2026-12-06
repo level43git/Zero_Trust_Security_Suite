@@ -1,0 +1,331 @@
+# Zero Trust Security Suite
+
+**Current Release:** `v1.42.3` · **Last Updated:** December 06, 2026  
+**By:** LEVEL 43 NETWORK  
+**Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
+**Official Downloads:** https://downloads.ztsuite.com
+
+---
+
+## What Is Zero Trust Security Suite?
+
+**Zero Trust Security Suite** is a 3-layer endpoint cybersecurity and zero-knowledge Password Vault platform built to stop phishing, credential theft, Man-in-the-Middle (MitM) interceptions, rogue Certificate Authorities, and Web3/crypto wallet drainer attacks.
+
+### Architecture Overview
+- **Layer 1 — Browser Extension (Chrome, Microsoft Edge, Brave & Chromium-Based Navigators):** Manifest V3 extension with compiled WebAssembly security enclaves, 35 proactive network/TLS/phishing/Web3 defenses, cloaked split-key smart autofill, zero-knowledge encrypted password vault, and a 12-language interface.
+- **Layer 2 — Native Endpoint Agent (`ZeroTrustAgent` — Windows, macOS & Linux):** Out-of-band SSL/TLS certificate verification, authoritative DNS/nameserver validation, cryptographic binary self-attestation, high-entropy local password generation, and Dedicated Offline Linux SSH Master Password custody.
+- **Layer 3 — Hardware NIST AAL3 Mobile Apps (Android & iOS) & Verification Gateway:** Hardware biometric login and vault approvals (Android StrongBox/TEE & iOS Secure Enclave) paired with real-time certificate, nameserver, and extension integrity verification.
+
+### Product Roadmap
+- **Core Structure:** `PASS` — 3-layer Zero Trust protection, WebAssembly vault, native endpoint agent, offline Linux SSH custody, and NIST AAL3 hardware mobile approvals.
+- **AWS Vault Replication:** `IN PROGRESS` — Sovereign client-side encrypted AWS S3 multi-region vault replication.
+- **Permanent Onchain Vault:** `Scheduled` — Immutable, client-encrypted multi-chain vault snapshots.
+- **Void Tier:** `Scheduled` — Eternal-keep and planetary-redundancy cold-storage tier.
+- **Storage Crypto Certifications (Financial Payments):** `Scheduled` — Independent security certifications for financial payment method storage.
+
+> **License:** Pure Private Proprietary Commercial License — © LEVEL 43 NETWORK. All rights reserved.
+
+---
+
+## Release Highlights
+
+### 🚀 Release v1.42.3 Highlights:
+- Automatic Stale Session Autofill Re-Sync on Vault Unlock
+- Actionable Credential Picker Status Popover & Initial Pointer Hover Support
+- Exact Host Domain Matching With Optional www. Normalization
+
+### 🚀 Release v1.42.2 Highlights:
+- Mouse-Hover Password Field Credential Picker & Anti-Flicker Transit
+- Top-Layer Modal & Sudo / Re-Auth Password Detection
+- Vault Domain Path Normalization & Above-Normal Priority Packaging
+
+### 🚀 Release v1.42.1 Highlights:
+- On-Focus Password Field Credential Picker & Partial Username Masking
+- SignServer Auxiliary Release Integrity Endpoint
+
+### 🚀 Release v1.42.0 Highlights:
+- Login with AWS
+- Self-Hosted Cryptographic SVG CAPTCHA on Standalone Email Auth
+- OTP Field Mask Moved to Free Tier
+- Developer Mode for Localhost (127.0.0.1) Ports
+- Wider Horizontal RDP Credentials Editor
+- Website GitHub-Cached Features Changelog Window & Searchable FAQ Database
+- Versioned Agent Auto-Updates & Non-Admin Elevated Update Modal
+- Complete 12-Language Subscription Panel Localization
+- Automated Public GitHub Release Notes
+
+### 🚀 Release v1.41.9 Highlights:
+- Wallet Extension Checkout Temporarily Deactivated (Soon)
+- Official Product Website Launch & Shellless Docker Release
+- Plesk Google Public CA Wildcard Certificate Automation
+
+### 🚀 Release v1.40.7 Highlights:
+- Live Website Version Sync CORS Support
+- Cred Store 2FA Confirmation Modal Availability
+
+### 🚀 Release v1.40.6 Highlights:
+- Standalone Email Lost-Password Recovery
+- Dedicated Linux SSH Master Password Onboarding Improvements
+
+### 🚀 Release v1.40.5 Highlights:
+- Method-Aware Welcome Email Templates
+- Single-Use Email Confirmation Link Expiration
+- Manual Entry & Linux SSH Signup Hardening
+
+### 🚀 Release v1.40.1 Highlights:
+- SignServer Health Metadata Redaction & Installer UI Polish
+
+### 🚀 Release v1.40.0 Highlights:
+- Authenticated Release Downloads & Cross-Platform Verified Agent Auto-Update
+
+### 🚀 Release v1.39.3 Highlights:
+- Native OS Uninstaller Support & Popup NS Privacy Masking
+
+### 🚀 Release v1.39.2 Highlights:
+- Slow-POST Login Auto-Save & Capture Resilience
+
+### 🚀 Release v1.39.0 Highlights:
+- Recommended Login Provider Badges & Standalone Clean-PC Confirmation
+
+### 🚀 Release v1.38.0 Highlights:
+- Cred Store 2FA Flow & Generated Password Copy Removal
+
+### 🚀 Release v1.37.0 Highlights:
+- Login Anti-Replay Protection & Core Isolation Auto-Enable
+- Payment Website Exclusion & Credit Card Isolation
+- End-to-End Encrypted Extension-to-Agent IPC
+
+### 🚀 Release v1.32.0 Highlights:
+- Kernel-Hardened Zero-Password RDP & RemoteApp Launcher Architecture
+
+### 🚀 Release v1.31.0 Highlights:
+- Standalone Email & Password Signup
+
+### 🚀 Release v1.30.0 Highlights:
+- 100% Microsoft-Native SSH Stack
+
+### 🚀 Release v1.29.0 Highlights:
+- Complete 12-Language Full-Page Localization Engine
+
+### 🚀 Release v1.28.0 Highlights:
+- Extension Settings Defense-in-Depth Hardening
+
+### 🚀 Release v1.27.0 Highlights:
+- IIFE Top-Level Symbol Minification
+
+### 🚀 Release v1.26.0 Highlights:
+- Stage-0 Anti-Dump Lock & Immediate Secret RAM Wipe
+
+### 🚀 Release v1.25.0 Highlights:
+- Expanded WebAssembly Enclave & esbuild Production Pipeline
+
+### 🚀 Release v1.24.0 Highlights:
+- Linux SSH Custody Guidance & Post-Connect Secret Scrubbing
+
+### 🚀 Release v1.23.0 Highlights:
+- Master Password Origin Badge in Vault Manager
+
+### 🚀 Release v1.22.0 Highlights:
+- Unified .ztbackup Import & Vault Activity Consolidation
+
+### 🚀 Release v1.21.0 Highlights:
+- Physical Mouse Entropy Harvesting
+
+### 🚀 Release v1.20.0 Highlights:
+- Master Password Memory-Wipe Hardening & Login Activity Tracking
+
+### 🚀 Release v1.19.0 Highlights:
+- Dedicated Offline Linux SSH Custody & Local Agent Generator
+
+### 🚀 Release v1.18.0 Highlights:
+- Google Drive Master Password Anti-Overwrite & Backup 2FA Protection
+
+### 🚀 Release v1.17.0 Highlights:
+- Dual-Engine Production Database Pool
+
+### 🚀 Release v1.16.0 Highlights:
+- Tier Credential Quotas & Route-Scoped Vault Payload Limits
+
+### 🚀 Release v1.15.0 Highlights:
+- Backup Import & AWS S3 Sync Payload Hardening
+
+### 🚀 Release v1.14.0 Highlights:
+- Per-User Vault Salt Cross-Epoch AWS S3 Sync
+
+### 🚀 Release v1.13.0 Highlights:
+- Sovereign Client-Side AWS S3 Vault Replication Sync
+
+### 🚀 Release v1.12.0 Highlights:
+- Passwordless Split-Key Vault Manager Unlock
+
+### 🚀 Release v1.11.0 Highlights:
+- Strict Internal Google DoH-First DNS Resolution
+- Instant Post-Login Hardware-Backed Autofill & AAL3 Vault Authentication
+
+### 🚀 Release v1.10.0 Highlights:
+- Multi-Step SSO Email Detection & React DOM Password Shield
+
+### 🚀 Release v1.9.0 Highlights:
+- Device-Bound Non-Extractable Session Auth & Split-Key Autofill
+
+### 🚀 Release v1.8.0 Highlights:
+- Website Login Save Confirmation Dialog
+
+### 🚀 Release v1.7.0 Highlights:
+- ZeroTrust Mobile NIST AAL3 Apps — Android & iOS
+- SignServer NIST AAL3 Backend & Hardening
+- ZeroTrust Chrome Extension
+- Release Automation
+
+### 🚀 Release v1.6.0 Highlights:
+- Full-Stack Security Audit Remediation
+- Google Cloud Secret Manager Runtime Secret Management
+- SignServer Backend Hardening
+- Chrome Extension & WebAssembly Enclaves
+- ZeroTrustAgent & Cross-Platform Installers
+- Auxiliary Services
+
+### 🚀 Release v1.5.25 Highlights:
+- Native Hardware-Accelerated Linux Standalone ELF Binary
+- Military-Grade Process Hardening, Anti-Hooking & Anti-Debugging Mitigations
+- Pre-Compiled Docker Deployment Package
+- Comprehensive Public Feature Catalog & Architecture Guide
+- Zero-Dependency High-Performance Rust Presentation Website
+- macOS Designer Test Release Package
+- Compiled WebAssembly Security Enclaves & Active Anti-Bypass Protection
+- Active Real-Time Integrity & Version Re-Check on Opening Vault Manager
+- Automated WebAssembly Build Pipeline
+- Complete In-Binary Asset Ingestion
+- Extension Anti-Tamper & Minimum Version Attestation Engine
+- Dead Code Cleanup
+
+### 🚀 Release v1.5.24 Highlights:
+- Per-Tier Dynamic Promotional Discounting Engine
+- Popup & Vault Tier Badging Polish
+- Collapsible Tier Upgrade Engine & Hierarchy Enforcement
+
+### 🚀 Release v1.5.23 Highlights:
+- Dynamic Tier Pricing Architecture & Elimination of Redundant Variables
+- Per-Tier Mathematical Promotional Discounting
+- Server-Driven Dynamic Tier Feature Descriptions
+- Popup & Vault Tier Badging Polish
+
+### 🚀 Release v1.5.22 Highlights:
+- Server-Blind Zero-Knowledge Website Autofill Handshake
+- Cryptographic Extension Attestation & Single-Use Replay Protection
+- Unified Main-Table Storage
+- Anti-Keylogger Native Setter & Plesk Obsidian SPA Compatibility
+- Settings Architecture Reorganization
+
+### 🚀 Release v1.5.21 Highlights:
+- Auto-Save Credentials to Password Vault on Completed Signup Only
+- Automated Website Sign-In with Saved Password Vault Credentials
+- Master Tier Function: Require 2FA OTP Code Before Website Sign-In / Autofill
+- Vault Label and Edit Field Tooltips & Helper Examples
+- UPnP Status Message Cleaned
+
+### 🚀 Release v1.5.20 Highlights:
+- Password Vault Inactivity Auto-Lock Extension by Tier
+- Master Function: ZeroTrustAgent Real-Time CVE Infrastructure & Web Product Blocker
+- Standardized Lock Icon 🔐 for Password Vault Manager
+- Single-Instance Password Vault Window Enforcement
+
+### 🚀 Release v1.5.19 Highlights:
+- Zero-Knowledge Password Vault At-Rest Encryption
+- Dual-Custody 2FA Key Derivation
+- Multi-Device Encrypted Cloud Sync for Pro & Master Tiers
+
+### 🚀 Release v1.5.18 Highlights:
+- Password Vault Hardening & Plaintext Elimination
+- Cryptographically Sealed .ztbackup Export & Import with 2FA OTP
+- Credential Versioning & Historical Audit Trail
+- Favorite Star & Millisecond Timestamp Precision
+- Automated AWS Cloud Vault Sync for Master Tier
+
+### 🚀 Release v1.5.17 Highlights:
+- Password Vault 2FA Unlock NameError Resolution
+
+### 🚀 Release v1.5.16 Highlights:
+- Chainstack Dedicated HTTPS RPC Support & Automatic Prioritization
+
+### 🚀 Release v1.5.15 Highlights:
+- Active Order In-Progress Notice Relocation to Payment Details Section
+- Master Tier Gold Styling for Web3 Payment Orders
+- Redesigned Password Vault & 2FA Unlock Experience
+
+### 🚀 Release v1.5.14 Highlights:
+- Active Order Display Isolation & Interactive Asset Pill Selection
+- Resilient BEP-20 Multi-Wallet Verification & BCH Matching
+
+### 🚀 Release v1.5.13 Highlights:
+- Password Cloaking Overlay Elevated to Master Subscription Tier
+- Active Order Switching Notifications & Protection
+- High-Capacity Dual-Layer BEP-20 & ZEC Auto-Detection
+
+### 🚀 Release v1.5.12 Highlights:
+- Address-Bar-Free Dedicated Popup Window for Web3 Checkout
+- Address-Bar-Free Popup Window for Google Drive Retrieval & Login
+- Instantaneous Automatic 6-Digit 2FA Submission
+
+### 🚀 Release v1.5.11 Highlights:
+- Web3 Wallet Extension Web-Checkout Delegation
+
+### 🚀 Release v1.5.10 Highlights:
+- Mandatory 2FA Gate & Warning Alert on Crypto Order Cancellation
+- Web3 Wallet Extension Dropdown & Direct Pay
+- 30-Minute Auto-Scan Interval Gate & Instant Order Restoration
+
+### 🚀 Release v1.4.9 Highlights:
+- Pro Function 12: Expanded High-Speed Local Port Scanner
+- Pro Function 24: Enforced Strong Password Generator & Manual Entry Blocker
+- Silent DigiCert & Custom Issuer Exception Handling
+
+### 🚀 Release v1.4.8 Highlights:
+- Fixed 1rpc.io Auto-Scanning
+- Reverse Block Chunk Scanning
+- Expanded Auto-Scan Lookback Window
+- Purged Incompatible RPC Nodes
+
+### 🚀 Release v1.4.7 Highlights:
+- Direct On-Chain Transaction Hash Verification
+- Manual TX Hash Input in Extension UI
+- Configurable Multi-RPC Endpoints with 1rpc.io Fallback for Auto-Scanning
+- Auto-Forwarding TX Hash from Web3 Wallet Extension
+
+### 🚀 Release v1.4.6 Highlights:
+- Zero-Dependency Web3 Wallet Extension Checkout
+
+### 🚀 Release v1.4.5 Highlights:
+- 1-Hour Web3 Autoscan Window with On-Demand Manual Verification
+
+### 🚀 Release v1.4.4 Highlights:
+- Web3 Scanner Rate Limiting & Throttling
+
+### 🚀 Release v1.4.3 Highlights:
+- Database Schema Versioning & Live Audit Reporting
+- Web3 Active Order Tab Persistence & Duplicate Order Prevention
+- 100% Official Binance RPC Dataseeds & Algorand Mainnet
+- Fortified Background Scanning
+
+### 🚀 Release v1.3.2 Highlights:
+- Web3 Multi-Chain Cryptocurrency Payments
+- Authenticator App 2FA Enforcement (RFC 6238 TOTP)
+
+### 🚀 Release v1.3.1 Highlights:
+- Mandatory Two-Factor Authentication (2FA) on Login
+- Function 14: DigiCert Exception Domain Option
+- Function 14: Custom Certificate Issuer Exceptions
+
+### 🚀 Release v1.3.0 Highlights:
+- Universal Multi-Gateway Payment Engine
+- Chrome Extension Payment & Subscription Interface Overhaul
+
+### 🚀 Release v1.2.9 Highlights:
+- Function 21: Download URL Guard & History Auditor Optimization
+- Pro Feature 2: Parental Controls & Content Filtering Architecture
+
+### 🚀 Release v1.2.6 Highlights:
+- Blocked Screen Settings Navigation
+- Download URL Guard Top Warning Banner Overhaul
+- Conditional ISP Support Call Instructions
+- Comprehensive Enforcement Levels in Extension Options
