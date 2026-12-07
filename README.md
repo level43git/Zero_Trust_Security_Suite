@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v1.42.7` · **Last Updated:** 2026-12-07 10:42:54 -05:00  
+**Current Release:** `v1.42.12` · **Last Updated:** 2026-12-07 11:56:53 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,24 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v1.42.12 Highlights — 2026-12-07 11:56:20 -05:00
+- Strict Empty-Password Rejection Across CredStore, First-Time Login Save & Vault
+
+### 🚀 Release v1.42.11 Highlights — 2026-12-07 11:52:05 -05:00
+- Vault Manager Credential Types (HTTP(S), FTP(S), SSH, MAIL with IMAP & SMTP)
+- Vault Manager Tabbed Views & Credential Archiving
+
+### 🚀 Release v1.42.10 Highlights — 2026-12-07 11:27:00 -05:00
+- SignServer Cloud Vault Metadata Preservation for Interactive & RDP Entries
+
+### 🚀 Release v1.42.9 Highlights — 2026-12-07 11:16:35 -05:00
+- Strict Website-Login Isolation for Interactive Local-Process Credentials
+- Explicit FTPS (FTP over TLS, Port 21) Release Publishing in Hardened package_release.exe
+
+### 🚀 Release v1.42.8 Highlights — 2026-12-07 10:56:45 -05:00
+- Native Executable File Picker in Vault Manager
+- Cross-Host Control-Panel Credential Matching for Interactive Processes
 
 ### 🚀 Release v1.42.7 Highlights — 2026-12-07 10:42:15 -05:00
 - Interactive Process Secret Authorization Popup Reliability & Desktop Alerts
