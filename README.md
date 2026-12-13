@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.0` · **Last Updated:** 2026-12-13 11:24:44 -05:00  
+**Current Release:** `v2.1.3` · **Last Updated:** 2026-12-13 12:45:40 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,19 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.3 Highlights — 2026-12-13 12:45:00 -05:00
+- Zero-Plaintext Local Indices
+- Zero-Plaintext domain, category & allowedProcess in ztPasswordVault + Blind domainTags on SignServer
+- Auto-Submit on 6-Digit Authenticator OTP Across All Modals
+- Plesk & Edit-Account Automatic Post-Submit Cred Store Modal
+
+### 🚀 Release v2.1.2 Highlights — 2026-12-13 12:04:00 -05:00
+- Instant Login-Time RDP & SSH Quick-Launch Popup Sync
+- Strict Website Autofill Isolation & Logout Cleanup Hardening
+
+### 🚀 Release v2.1.1 Highlights — 2026-12-13 11:46:00 -05:00
+- Single-Prompt 2FA / Mobile App (NIST AAL3) Login Guarantee
 
 ### 🚀 Release v2.1.0 Highlights — 2026-12-13 11:20:00 -05:00
 - Automatic Built-In Isolated SSHv2 Client Enforcement When Rules Are Active
