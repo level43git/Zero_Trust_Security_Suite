@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v1.42.12` · **Last Updated:** 2026-12-07 11:56:53 -05:00  
+**Current Release:** `v2.1.0` · **Last Updated:** 2026-12-13 11:24:44 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,36 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.0 Highlights — 2026-12-13 11:20:00 -05:00
+- Automatic Built-In Isolated SSHv2 Client Enforcement When Rules Are Active
+- Native Windows RDP Desktop Resolution Fit & Dynamic Scaling
+- Native Windows RemoteApp (RAIL) Seamless Window & Interaction Fix
+- RDP Connecting Screen Settings — Custom Picture & Zero-Dependency 3D Arrow Minigame
+
+### 🚀 Release v2.0.14 Highlights — 2026-12-13 10:35:00 -05:00
+- Official Chrome Web Store Production Launch
+- 2FA / Mobile App (NIST AAL3) Before Master Password Retrieval
+- PROD Release Gate — Eliminated --rotate-core-secrets
+- Cross-Context Refresh Token Synchronization & Collision Grace
+- Password Guard, Cred Store, & Prevent Password Change
+- Enterprise Vault, SSH, RDP, Billing & Network Upgrades (v2.0.2–v2.0.14)
+
+### 🚀 Release v2.0.1 Highlights — 2026-12-09 12:07:32 -05:00
+- Dedicated Offline Linux SSH Split-Custody Double-Encryption & 2FA/AAL3-First Gate
+- Removed "Secure Email" Master Password Backup Method
+- Extensionless Google Drive Master Password Backup
+- Fresh GSM Secret & Rotated Hybrid + ML-KEM-1024 Keyset
+- Unified dpopPublicKeySpki Enrollment Across All Clients
+
+### 🚀 Release v2.0.0 Highlights — 2026-12-09 10:30:38 -05:00
+- Post-Quantum Hybrid Master Password Envelope
+- Zero-Knowledge authSecret Separation
+- Google Drive Split-Custody E2EE & 2FA/AAL3-First Unwrap Gate
+- Global Sender-Constrained X-ZT- (RFC 9449), Rotating Refresh Tokens & Sealed Extension Storage
+- Strict Blind E2EE Master Tier One-Time Secret Links
+- Option 37 — Strictly Master Password Handling by ZeroTrustAgent
+- In-Page Local Agent Offline Warning Banner
 
 ### 🚀 Release v1.42.12 Highlights — 2026-12-07 11:56:20 -05:00
 - Strict Empty-Password Rejection Across CredStore, First-Time Login Save & Vault
