@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.3` · **Last Updated:** 2026-12-13 12:45:40 -05:00  
+**Current Release:** `v2.1.4` · **Last Updated:** 2026-12-13 21:10:04 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,11 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.4 Highlights — 2026-12-13 21:08:00 -05:00
+- Master Tier Website Client Secret Screen-Masking & Direct API Cred Store
+- Amazon Sign-In False-Positive Prevention & Registration Password Generation Fix
+- Official Website Live GitHub-First Changelog Sync with Local Fallback
 
 ### 🚀 Release v2.1.3 Highlights — 2026-12-13 12:45:00 -05:00
 - Zero-Plaintext Local Indices
