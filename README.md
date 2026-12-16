@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.9` · **Last Updated:** 2026-12-16 13:15:26 -05:00  
+**Current Release:** `v2.1.12` · **Last Updated:** 2026-12-16 16:11:39 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,19 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.12 Highlights — 2026-12-16 16:30:00 -05:00
+- Precision Password Generator Scoping
+- Real-Time Password Vault Manager Sync
+- SMTP & Multi-Service Settings Form Autofill
+- Mobile App Native Google Sign-In Progression & Dialog Feedback
+
+### 🚀 Release v2.1.11 Highlights — 2026-12-16 14:15:00 -05:00
+- Refined Official Website Downloads UI
+
+### 🚀 Release v2.1.10 Highlights — 2026-12-16 13:45:00 -05:00
+- Native Android Google Sign-In
+- Official Website Live GitHub-First Changelog CORS Fix
 
 ### 🚀 Release v2.1.8 Highlights — 2026-12-16 13:00:00 -05:00
 - Mobile App Google OAuth HTTPS Relay Callback & Deep-Link Handshake
