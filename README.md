@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.7` · **Last Updated:** 2026-12-16 11:17:23 -05:00  
+**Current Release:** `v2.1.9` · **Last Updated:** 2026-12-16 13:15:26 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,20 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.8 Highlights — 2026-12-16 13:00:00 -05:00
+- Mobile App Google OAuth HTTPS Relay Callback & Deep-Link Handshake
+- High-Definition Native Windows RemoteApp & Direct RDP Rendering
+- Official Website ARM64 Grouped Downloads, Mobile Apps Section & Live GitHub Changelog Sync
+
+### 🚀 Release v2.1.7 Highlights — 2026-12-16 11:17:00 -05:00
+- Developer Mode Custom Ports Whitelisting for Local Webserver Audits
+- Full ARM64 Agent & Android APK Distribution Packaging
+
+### 🚀 Release v2.1.6 Highlights — 2026-12-16 10:12:00 -05:00
+- Pro & Master Login Access Governance
+- Pro Cloud Provider Console Auto-Logout & Extension Update Notice
+- Redesigned Mobile App UI
 
 ### 🚀 Release v2.1.5 Highlights — 2026-12-13 21:42:00 -05:00
 - Arch Linux, Alpine Linux & FreeBSD Native Packages
