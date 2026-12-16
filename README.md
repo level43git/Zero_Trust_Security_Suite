@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.5` · **Last Updated:** 2026-12-13 21:45:08 -05:00  
+**Current Release:** `v2.1.7` · **Last Updated:** 2026-12-16 11:17:23 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
