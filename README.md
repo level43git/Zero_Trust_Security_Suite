@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.13` · **Last Updated:** 2026-12-20 14:53:13 -05:00  
+**Current Release:** `v2.1.14` · **Last Updated:** 2026-12-20 16:20:27 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,11 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.14 Highlights — 2026-12-20 16:20:00 -05:00
+- Streamlined One-Time Post-Quantum Save Modal & Full Interactive Credential Prompts
+- 100% First-Party Native Windows PowerShell 7.6+ / .NET 10+ PQC Save Script
+- Native Linux / macOS / BSD OpenSSL 3.5+ Auto-Discovery & Native OS Upgrade Prompt
 
 ### 🚀 Release v2.1.13 Highlights — 2026-12-20 14:52:00 -05:00
 - One-Time Post-Quantum Blind Credential Save Link
