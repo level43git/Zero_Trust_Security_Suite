@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.35` · **Last Updated:** 2026-12-29 14:27:11 -05:00  
+**Current Release:** `v2.1.37` · **Last Updated:** 2026-12-29 15:42:40 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,16 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.37 Highlights — 2026-12-29 15:42:00 -05:00
+- Clean Sequential Extension Settings Numbering & Seasonal New Year Banner
+- Vault Archived Credential Quotas, Top-Left Drag Handle & Redesigned SSH Credential Cards
+- Exact Hop-Count Auto-Apply & AWS Replication / Sign-In Reliability Hardening
+
+### 🚀 Release v2.1.36 Highlights — 2026-12-29 14:56:00 -05:00
+- Auto-Calibrated High-Precision CUDA GPU & P-Core Pinned Time Reality Metrology Engine
+- ZeroTrustAgent Ranked Directly Inside Time Reality Providers Table
+- True Consensus-to-Consensus Oscillator Drift Compensation & 1.5 ms Clock Discipline
 
 ### 🚀 Release v2.1.35 Highlights — 2026-12-29 14:26:00 -05:00
 - ZeroTrustAgent Local Precision Time Provider — Recommended for Trading & Score Eligibility Gate
