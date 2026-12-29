@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.37` · **Last Updated:** 2026-12-29 15:42:40 -05:00  
+**Current Release:** `v2.1.38` · **Last Updated:** 2026-12-29 17:30:08 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,13 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.38 Highlights — 2026-12-29 17:28:00 -05:00
+- Cred Store Modal One-Time Delete-After-Use Option for API Secrets
+- True Website Auto-Login & Nested OTP / NIST AAL3 Authentication Sub-Function
+- Encrypted Cloud Persistence for RDP Connecting Screen Settings
+- Login IP Whitelist Safeguards, OTP / NIST AAL3 Save Verification & Reminder Emails
+- Deep Cloud Provider Auto-Logout Session Wipe
 
 ### 🚀 Release v2.1.37 Highlights — 2026-12-29 15:42:00 -05:00
 - Clean Sequential Extension Settings Numbering & Seasonal New Year Banner
