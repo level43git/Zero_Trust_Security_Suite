@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.38` · **Last Updated:** 2026-12-29 17:30:08 -05:00  
+**Current Release:** `v2.1.40` · **Last Updated:** 2026-12-30 11:42:35 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,14 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.40 Highlights — 2026-12-30 11:42:00 -05:00
+- OS >= TLS 1.3 Capability & Modern Suite Guard Moved to Free Security Features
+- Full Logged-Out Free Local Mode for OS TLS 1.3 Activation
+
+### 🚀 Release v2.1.39 Highlights — 2026-12-30 11:32:00 -05:00
+- OS TLS 1.3 Modern Suite & Key-Exchange Verification
+- One-Click Modern TLS 1.3 Suite Activation
 
 ### 🚀 Release v2.1.38 Highlights — 2026-12-29 17:28:00 -05:00
 - Cred Store Modal One-Time Delete-After-Use Option for API Secrets
