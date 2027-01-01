@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.40` · **Last Updated:** 2026-12-30 11:42:35 -05:00  
+**Current Release:** `v2.1.42` · **Last Updated:** 2026-12-31 18:01:09 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,15 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.1.42 Highlights — 2026-12-31 18:05:00 -05:00
+- Suite-Wide Process Memory & Anti-Hooking Hardening
+- Instant First-Tap Mobile Autofill & Smarter Automatic Vault Sync
+- Official Chrome Mobile Autofill Setup Guide
+
+### 🚀 Release v2.1.41 Highlights — 2026-12-30 16:07:00 -05:00
+- 79% Smaller Windows Agent Installer & Tiny Uninstaller
+- Hardened Release Packaging
 
 ### 🚀 Release v2.1.40 Highlights — 2026-12-30 11:42:00 -05:00
 - OS >= TLS 1.3 Capability & Modern Suite Guard Moved to Free Security Features
