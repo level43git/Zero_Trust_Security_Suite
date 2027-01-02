@@ -1,8 +1,8 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.1.42` · **Last Updated:** 2026-12-31 18:01:09 -05:00  
+**Current Release:** `v2.2.3` · **Last Updated:** 2027-01-01 22:03:58 -05:00  
 **By:** LEVEL 43 NETWORK  
-**Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.info` *(Any other domain is NOT an official website of this project.)*  
+**Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.org` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
 
 ---
@@ -28,6 +28,24 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.2.3 Highlights — 2027-01-01 22:00:00 -05:00
+- ARP & Neighbor Poisoning Guard with Instant Primary-MAC Clone Eviction
+- Monotonic Android Mobile Build Codes & Automated Release Packaging Parity
+
+### 🚀 Release v2.2.2 Highlights — 2027-01-01 17:37:00 -05:00
+- Freshly Built Android v2.2.2 Mobile App with Automatic Highest-Strength Hardware Keys & Green Arrow Status UI
+- Accurate Mobile App Approval Countdown in Process Authorization Popups
+- Full Suite Parity Package (v2.2.2)
+
+### 🚀 Release v2.2.1 Highlights — 2027-01-01 17:15:00 -05:00
+- Automatic Highest-Strength Hardware Key Upgrade & Status Display
+- Official Domain Update
+
+### 🚀 Release v2.2.0 Highlights — 2027-01-01 16:07:00 -05:00
+- Server-Authoritative Website Login Consent & Anti-Downgrade Protection
+- Mandatory OTP / NIST AAL3 Protection Across Sensitive Settings
+- Live OS Time Provider Inspection & Overall Winner Telemetry
 
 ### 🚀 Release v2.1.42 Highlights — 2026-12-31 18:05:00 -05:00
 - Suite-Wide Process Memory & Anti-Hooking Hardening
