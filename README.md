@@ -1,6 +1,6 @@
 # Zero Trust Security Suite
 
-**Current Release:** `v2.2.3` · **Last Updated:** 2027-01-01 22:03:58 -05:00  
+**Current Release:** `v2.2.5` · **Last Updated:** 2027-01-01 23:39:29 -05:00  
 **By:** LEVEL 43 NETWORK  
 **Official Websites:** `ztsuite.com`, `ztsuite.net`, `ztsuite.org` *(Any other domain is NOT an official website of this project.)*  
 **Official Downloads:** https://downloads.ztsuite.com
@@ -28,6 +28,13 @@
 ---
 
 ## Release Highlights
+
+### 🚀 Release v2.2.5 Highlights — 2027-01-01 23:38:00 -05:00
+- Refined 4-View Options Workspace
+
+### 🚀 Release v2.2.4 Highlights — 2027-01-01 22:47:00 -05:00
+- 9 Interactive Settings Layout Views Inside Options Design & Theme Gallery
+- Cross-Platform Multi-Stage LAN Device Hostname Discovery
 
 ### 🚀 Release v2.2.3 Highlights — 2027-01-01 22:00:00 -05:00
 - ARP & Neighbor Poisoning Guard with Instant Primary-MAC Clone Eviction
